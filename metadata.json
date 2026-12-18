@@ -1,0 +1,6 @@
+{
+  "name": "Đại Việt Chiến Ký",
+  "description": "Game chiến thuật 2D theo làn mang đậm bản sắc lịch sử và mỹ thuật dân gian Việt Nam qua 3 thời đại: Hùng Vương, Hai Bà Trưng và Nhà Trần.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

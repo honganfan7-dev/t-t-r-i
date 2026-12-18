@@ -1,0 +1,131 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Playfair Display", Georgia, serif;
+  --font-body: "Be Vietnam Pro", system-ui, -apple-system, sans-serif;
+  --color-lacquer: #1b130e;
+  --color-bronze: #2c2017;
+  --color-bronze-light: #4a3525;
+  --color-parchment: #f3e6c9;
+  --color-parchment-dim: #cbb893;
+  --color-vermilion: #b82921;
+  --color-vermilion-bright: #d93b30;
+  --color-gold: #d99b26;
+  --color-gold-bright: #f2be49;
+  --color-jade: #2f6f4e;
+  --color-jade-light: #48996e;
+  --color-river: #264857;
+}
+
+@layer base {
+  html,
+  body,
+  #root {
+    width: 100%;
+    height: 100%;
+    margin: 0;
+    padding: 0;
+    font-family: var(--font-body);
+    background-color: #1b130e;
+    color: #f3e6c9;
+    overflow: hidden;
+    -webkit-tap-highlight-color: transparent;
+    touch-action: manipulation;
+  }
+}
+
+.font-display {
+  font-family: var(--font-display);
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+/* Custom parchment & bronze woodcut framing without backdrop-blur */
+.panel-bronze {
+  background-color: rgba(28, 19, 14, 0.94);
+  border: 1.5px solid #8a642c;
+  box-shadow:
+    inset 0 1px 0 rgba(242, 190, 73, 0.28),
+    0 10px 28px rgba(0, 0, 0, 0.55);
+}
+
+.panel-parchment {
+  background-color: #efe0bd;
+  color: #21160f;
+  border: 2px solid #5a3e22;
+  box-shadow:
+    inset 0 0 0 1px rgba(255, 248, 224, 0.55),
+    0 8px 24px rgba(0, 0, 0, 0.45);
+}
+
+.btn-seal {
+  background-color: #b82921;
+  color: #fcf3dc;
+  border: 1.5px solid #f2be49;
+  box-shadow:
+    inset 0 1px 0 rgba(255, 232, 178, 0.35),
+    0 4px 0 #66140f,
+    0 8px 18px rgba(0, 0, 0, 0.45);
+  transition: transform 120ms cubic-bezier(0.16, 1, 0.3, 1), background-color 120ms ease;
+}
+
+.btn-seal:hover:not(:disabled) {
+  background-color: #cf342b;
+  transform: translateY(-1px);
+}
+
+.btn-seal:active:not(:disabled) {
+  transform: translateY(2px);
+  box-shadow:
+    inset 0 1px 0 rgba(255, 232, 178, 0.25),
+    0 1px 0 #66140f,
+    0 2px 6px rgba(0, 0, 0, 0.45);
+}
+
+.btn-bronze {
+  background-color: #2e2117;
+  color: #f3e6c9;
+  border: 1.5px solid #8a642c;
+  box-shadow:
+    inset 0 1px 0 rgba(242, 190, 73, 0.2),
+    0 3px 0 #140d09;
+  transition: transform 120ms cubic-bezier(0.16, 1, 0.3, 1), background-color 120ms ease, border-color 120ms ease;
+}
+
+.btn-bronze:hover:not(:disabled) {
+  background-color: #3d2c1f;
+  border-color: #d99b26;
+}
+
+.btn-bronze:active:not(:disabled) {
+  transform: translateY(2px);
+  box-shadow: 0 1px 0 #140d09;
+}
+
+.text-stroke-dark {
+  paint-order: stroke fill;
+  -webkit-text-stroke: 3px rgba(24, 15, 10, 0.85);
+}
+
+.scrollbar-thin::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+.scrollbar-thin::-webkit-scrollbar-track {
+  background: #1b130e;
+}
+
+.scrollbar-thin::-webkit-scrollbar-thumb {
+  background: #735327;
+  border-radius: 3px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
+}
